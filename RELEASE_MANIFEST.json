@@ -1,0 +1,182 @@
+{
+  "schema": "paper-candidate-release-manifest-v1",
+  "candidate": "openfaith",
+  "date": "2026-10-26",
+  "artifacts": [
+    {
+      "path": ".gitattributes",
+      "bytes": 608,
+      "sha256": "823e5b8868269fddfd615e1f28ee53ae840d9f0c84e40b4714b6d476159c6f93"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 76,
+      "sha256": "f4c4957cc3f62fe492a77bc372225ba0729f62f285555b3dfbc9b4e02420ae54"
+    },
+    {
+      "path": "ASSETS.json",
+      "bytes": 1443,
+      "sha256": "363854fbb6393c21f7872e0173fd23469a88ad4c08254f872c5cf2d828aa19f5"
+    },
+    {
+      "path": "docs/PAPER_MAP.md",
+      "bytes": 1527,
+      "sha256": "65c4a1e47549b655d5007387303d786b0c309253ab7c4130b9f66858e376dbd9"
+    },
+    {
+      "path": "examples/coverage_k2_responses.npz",
+      "bytes": 2847762,
+      "sha256": "8dfad03138b4f09c56e92868e69692c6ddf8752138277c293eda5755c7f45da1"
+    },
+    {
+      "path": "examples/small_responses.npz",
+      "bytes": 8392,
+      "sha256": "a3555cb919913f3eaf39a11d0688bff8cf292071f260b7e7b8388a1f0d815b65"
+    },
+    {
+      "path": "GIT_STORAGE.md",
+      "bytes": 862,
+      "sha256": "c81749f4d8c5cf1fbf20f47bcc3e16e1b4ccbbb258e0c666067968437ec17abd"
+    },
+    {
+      "path": "models/original/strict_k2.joblib",
+      "bytes": 1406081,
+      "sha256": "ee47305f0521e44981d560ee26d8b31c98c937d96f1cfdc767733ec0e6a86f4f"
+    },
+    {
+      "path": "models/original/strict_k2.json",
+      "bytes": 571,
+      "sha256": "65d79198783b3a8a8309c9dde73583f012eaec6cd8c47c626b18f61151269bcc"
+    },
+    {
+      "path": "models/original/submission_k2.joblib",
+      "bytes": 151017,
+      "sha256": "7c2564591b8c0d4da3860ff2933c1c65eec22ec6ffcfa1d7547731cf27f666f1"
+    },
+    {
+      "path": "models/original/submission_k2.json",
+      "bytes": 587,
+      "sha256": "1f601a45d95f68ce6b9ed273cc176f81f0fcb095864de5c2608c1c77f57f95bd"
+    },
+    {
+      "path": "models/strict_k2.json",
+      "bytes": 6568446,
+      "sha256": "d77c769d9b0bbfef9877f845b223c586b748ee7e061bc950375a603c9c852257"
+    },
+    {
+      "path": "models/submission_k2.json",
+      "bytes": 758603,
+      "sha256": "169b387631bdd4db0ae7dc60f51b1e3d17a4356affaee7ba99bf3d3ce49c2d8e"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 382,
+      "sha256": "797aad168468138a92cd3cf189fa0626a559e34b7a241423d7f657f27ed0e32b"
+    },
+    {
+      "path": "provenance/MODEL_CONVERSION.json",
+      "bytes": 1288,
+      "sha256": "1dfd63e61604281d2aa2624e7228385baa969d449c8e726f7401ded639066b23"
+    },
+    {
+      "path": "provenance/SOURCE_BINDINGS.json",
+      "bytes": 1873,
+      "sha256": "1949fc35ac5588cadf5c84ce24a3334bd47150846e0075c7a47baea196033fca"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 596,
+      "sha256": "45a1cd5aae2fedb862735f18ea0d29f86da1e1f041c092276e2fbfcad597f454"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4990,
+      "sha256": "59b0b722524eff0d41af64e4c256ccc915f49973d0bfea7fcef904efd94aef5c"
+    },
+    {
+      "path": "requirements-inference.lock.txt",
+      "bytes": 27,
+      "sha256": "a69f80f4c8bc1f83e03dd2b75419a1d9cb29bb326429b0d9896bfb9ace766275"
+    },
+    {
+      "path": "requirements-tested.txt",
+      "bytes": 211,
+      "sha256": "1732f743bd8a402f8ee8a7224a5a5405af5d52e1fe1c723834b65fb2e4641d4d"
+    },
+    {
+      "path": "requirements-training.lock.txt",
+      "bytes": 69,
+      "sha256": "3fb46210c0132cf84afa0d5e713c6a4bef758ebdf6ab8d27c800c5d535fd55ad"
+    },
+    {
+      "path": "scripts/reexport_archived_models.py",
+      "bytes": 2366,
+      "sha256": "15e8790115742bb7dd3674b2296fda0e36ad9288e2a2ea8301f83f659d22c0d7"
+    },
+    {
+      "path": "src/openfaith_release/__init__.py",
+      "bytes": 182,
+      "sha256": "c81c28a3493aa8aaaa1e6e138cb834c0a15743948557456ef942cd5b306f9712"
+    },
+    {
+      "path": "src/openfaith_release/__main__.py",
+      "bytes": 29,
+      "sha256": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3"
+    },
+    {
+      "path": "src/openfaith_release/canonical.py",
+      "bytes": 2585,
+      "sha256": "65ef8f42001a1ec6f252c8665901181060b9d25656f21a7224b7303d441d5ed3"
+    },
+    {
+      "path": "src/openfaith_release/cli.py",
+      "bytes": 5070,
+      "sha256": "d304e425fa5d24767d025b38ed182a2fa1fe911b4e9a20f23d51a1e95a05e369"
+    },
+    {
+      "path": "src/openfaith_release/export.py",
+      "bytes": 3073,
+      "sha256": "089f4a79588ec945470f64df353a12991eaf4122a40c1928940ca27af566ffc1"
+    },
+    {
+      "path": "src/openfaith_release/features.py",
+      "bytes": 1497,
+      "sha256": "3a3b0e4d7f1c304264f5c0e0833776b4de0d7b64e837d13aab288661fa3acc17"
+    },
+    {
+      "path": "src/openfaith_release/fit.py",
+      "bytes": 2452,
+      "sha256": "1da0b1dba7c58a5d180abe0937f4e9a1b4fb91c4336544749e377d7a76b42228"
+    },
+    {
+      "path": "src/openfaith_release/io.py",
+      "bytes": 578,
+      "sha256": "5d854fc06d748a284537457092bf2722280d139667fb9cc46c60c078192c37a0"
+    },
+    {
+      "path": "src/openfaith_release/metrics.py",
+      "bytes": 3592,
+      "sha256": "aa066ec9bce4a7b76378f369ad653cf81a74b3f280a924fd9ea177df5aa418d7"
+    },
+    {
+      "path": "src/openfaith_release/portable.py",
+      "bytes": 5254,
+      "sha256": "4fce55eac476b3ac32438c537af064ff68547d0f86820d3f0ab6ba1e9c9106c5"
+    },
+    {
+      "path": "src/openfaith_release/training_math.py",
+      "bytes": 15860,
+      "sha256": "87020dad862fb86e862abbdd5cbbff94b97bfba69e037c4bfdcb65df9c6b48c1"
+    },
+    {
+      "path": "tests/test_release.py",
+      "bytes": 8594,
+      "sha256": "7ee2788e8053bd09255106db652db35d698239b81137712f1ebb37842a1068bb"
+    },
+    {
+      "path": "VERIFY.json",
+      "bytes": 3868,
+      "sha256": "7238e878fa02231a70be9600026e18cf13fe2f41cfeb46536300249f86ce60a2"
+    }
+  ]
+}

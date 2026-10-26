@@ -1,0 +1,45 @@
+{
+  "artifacts": [
+    {
+      "bytes": 1406081,
+      "path": "models/original/strict_k2.joblib",
+      "sha256": "ee47305f0521e44981d560ee26d8b31c98c937d96f1cfdc767733ec0e6a86f4f"
+    },
+    {
+      "bytes": 571,
+      "path": "models/original/strict_k2.json",
+      "sha256": "65d79198783b3a8a8309c9dde73583f012eaec6cd8c47c626b18f61151269bcc"
+    },
+    {
+      "bytes": 151017,
+      "path": "models/original/submission_k2.joblib",
+      "sha256": "7c2564591b8c0d4da3860ff2933c1c65eec22ec6ffcfa1d7547731cf27f666f1"
+    },
+    {
+      "bytes": 587,
+      "path": "models/original/submission_k2.json",
+      "sha256": "1f601a45d95f68ce6b9ed273cc176f81f0fcb095864de5c2608c1c77f57f95bd"
+    },
+    {
+      "bytes": 6568446,
+      "path": "models/strict_k2.json",
+      "sha256": "d77c769d9b0bbfef9877f845b223c586b748ee7e061bc950375a603c9c852257"
+    },
+    {
+      "bytes": 758603,
+      "path": "models/submission_k2.json",
+      "sha256": "169b387631bdd4db0ae7dc60f51b1e3d17a4356affaee7ba99bf3d3ce49c2d8e"
+    },
+    {
+      "bytes": 2847762,
+      "path": "examples/coverage_k2_responses.npz",
+      "sha256": "8dfad03138b4f09c56e92868e69692c6ddf8752138277c293eda5755c7f45da1"
+    },
+    {
+      "bytes": 8392,
+      "path": "examples/small_responses.npz",
+      "sha256": "a3555cb919913f3eaf39a11d0688bff8cf292071f260b7e7b8388a1f0d815b65"
+    }
+  ],
+  "schema": "openfaith-release-assets-v1"
+}

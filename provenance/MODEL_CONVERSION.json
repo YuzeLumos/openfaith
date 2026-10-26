@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "max_ensemble_error": 0.0,
+      "max_every_fold_error": 0.0,
+      "max_oof_error": 0.0,
+      "max_stress_error": 0.0,
+      "model": "submission_k2",
+      "portable_model_sha256": "169b387631bdd4db0ae7dc60f51b1e3d17a4356affaee7ba99bf3d3ce49c2d8e",
+      "records": 3080,
+      "source_model_sha256": "7c2564591b8c0d4da3860ff2933c1c65eec22ec6ffcfa1d7547731cf27f666f1",
+      "stress_records": 2048,
+      "tolerance": 1e-12
+    },
+    {
+      "max_ensemble_error": 0.0,
+      "max_every_fold_error": 0.0,
+      "max_oof_error": 0.0,
+      "max_stress_error": 0.0,
+      "model": "strict_k2",
+      "portable_model_sha256": "d77c769d9b0bbfef9877f845b223c586b748ee7e061bc950375a603c9c852257",
+      "records": 3080,
+      "source_model_sha256": "ee47305f0521e44981d560ee26d8b31c98c937d96f1cfdc767733ec0e6a86f4f",
+      "stress_records": 2048,
+      "tolerance": 1e-12
+    }
+  ],
+  "feature_arithmetic_matches_frozen_bank_exactly": true,
+  "original_dataset_images_included": false,
+  "response_fixture_sha256": "8dfad03138b4f09c56e92868e69692c6ddf8752138277c293eda5755c7f45da1",
+  "schema": "openfaith-model-conversion-v1",
+  "source_response_bank_sha256": "a68b04863cb052f71b8ccf66c84410f35d27426b5b4424008e767240bd280da6"
+}

@@ -1,0 +1,15 @@
+{
+  "protocol": "strict-source-panel-additional-audit",
+  "reference_status": "PASS_STRICT_SOURCE_PANEL",
+  "runtime": {
+    "joblib": "1.6.0",
+    "numpy": "2.1.3",
+    "python": "3.12.14",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "schema": "openfaith-original-model-identity-v1",
+  "source_receipt_sha256": "0aa128dc7e4be6a39f5f34e80431c45f9de1d4cdf0d8eba453866a95aeb9de80",
+  "source_relative_path": "outputs/rebuttal_20261025/strict_k2/MODELS.joblib",
+  "source_sha256": "ee47305f0521e44981d560ee26d8b31c98c937d96f1cfdc767733ec0e6a86f4f"
+}

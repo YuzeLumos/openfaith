@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openfaith-release"
+version = "0.1.0rc1"
+description = "Portable OpenFaith K2 risk auditing and frozen-response replay"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2"]
+
+[project.optional-dependencies]
+train = ["scikit-learn==1.6.1", "joblib==1.6.0"]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+openfaith = "openfaith_release.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

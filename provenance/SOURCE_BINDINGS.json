@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "source": "experiments/belief_space/tff_e0_failure_diagnostic_v1_2_canonicalization_20260720/canonical_e0.py",
+      "source_sha256": "65ef8f42001a1ec6f252c8665901181060b9d25656f21a7224b7303d441d5ed3",
+      "destination": "src/openfaith_release/canonical.py",
+      "destination_sha256": "65ef8f42001a1ec6f252c8665901181060b9d25656f21a7224b7303d441d5ed3",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "source": "experiments/belief_space/tff_directional_gbdt_v1_20260720/experiment.py",
+      "source_sha256": "0593979f45b661edbdb4bee2513b73cd03fc24ce1f03bbc776758dac5f13bd39",
+      "destination": "src/openfaith_release/training_math.py",
+      "destination_sha256": "87020dad862fb86e862abbdd5cbbff94b97bfba69e037c4bfdcb65df9c6b48c1",
+      "transformation": "AST-selected complete definitions; numerical bodies unchanged",
+      "symbols": [
+        "ALL_E_CANDIDATES",
+        "Candidate",
+        "CandidateEvaluation",
+        "ExperimentContractError",
+        "MonotonePlatt",
+        "ROOT_CANDIDATES",
+        "_evaluate_candidates",
+        "_inner_oof",
+        "_select",
+        "_validate_split",
+        "binary_nll",
+        "clipped_logit",
+        "make_estimator",
+        "nested_model_predictions",
+        "positive_probability"
+      ]
+    },
+    {
+      "source": "experiments/belief_space/tff_directional_gbdt_v1_20260720/statistics.py",
+      "source_sha256": "7419445b8b36df339988f9ad34917b858b9ae40cf70b8160cd8b91836fad5bd3",
+      "destination": "src/openfaith_release/metrics.py",
+      "destination_sha256": "aa066ec9bce4a7b76378f369ad653cf81a74b3f280a924fd9ea177df5aa418d7",
+      "transformation": "AST-selected complete definitions; numerical bodies unchanged",
+      "symbols": [
+        "_groups",
+        "metric_bundle"
+      ]
+    }
+  ]
+}
