@@ -1,7 +1,7 @@
 {
   "schema": "paper-candidate-release-manifest-v1",
   "candidate": "openfaith",
-  "date": "2026-10-26",
+  "date": "2026-10-27",
   "artifacts": [
     {
       "path": ".gitattributes",
@@ -35,8 +35,8 @@
     },
     {
       "path": "GIT_STORAGE.md",
-      "bytes": 862,
-      "sha256": "c81749f4d8c5cf1fbf20f47bcc3e16e1b4ccbbb258e0c666067968437ec17abd"
+      "bytes": 910,
+      "sha256": "b595e256ed631462b87dac76df7f37d3a2a3475587337ccf75c3f8438e8e6907"
     },
     {
       "path": "models/original/strict_k2.joblib",
@@ -84,14 +84,19 @@
       "sha256": "1949fc35ac5588cadf5c84ce24a3334bd47150846e0075c7a47baea196033fca"
     },
     {
+      "path": "PUBLICATION.json",
+      "bytes": 338,
+      "sha256": "562e31644374f87f65e28a98fc825f4725b841dc53bb1ee067cf83547fbe2d3b"
+    },
+    {
       "path": "pyproject.toml",
       "bytes": 596,
       "sha256": "45a1cd5aae2fedb862735f18ea0d29f86da1e1f041c092276e2fbfcad597f454"
     },
     {
       "path": "README.md",
-      "bytes": 4990,
-      "sha256": "59b0b722524eff0d41af64e4c256ccc915f49973d0bfea7fcef904efd94aef5c"
+      "bytes": 5276,
+      "sha256": "20d3085c7309a6a36761471dee596e739fec2f26faa6ff3808778523c04c2b61"
     },
     {
       "path": "requirements-inference.lock.txt",

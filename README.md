@@ -1,5 +1,13 @@
 # OpenFaith — portable K2 release candidate
 
+## Public release candidate
+
+`v0.1.0-rc1` publishes the tested core code and companion model/state assets.
+The locally executed checks and coverage limits are recorded in `VERIFY.json`
+and below; complete raw-data-to-paper-table reproduction is not claimed.
+License status is recorded in `NOTICE`.
+
+
 **Why Johnny Can't Trust the Detector: Closing the Loop in Open-World Image
 Forensics**, AAAI 2027 submission 12363.
 
@@ -103,5 +111,5 @@ It does not regenerate images, detector features or T/C registrations, and
 it does not reproduce the complete 1F/K=5 Full tables. `docs/PAPER_MAP.md`
 records this boundary and the missing external detector/data interfaces.
 Original numerical bodies and model/source hashes are in `provenance/`.
-This is an author-review candidate; select the original-code license before
-public distribution (see `NOTICE`).
+The original-code license has not yet been selected; see `NOTICE` for the
+current license status.
