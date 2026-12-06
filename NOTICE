@@ -1,5 +1,12 @@
-OpenFaith release candidate — original research code and trained parameters.
-An open-source license for the original work has not yet been selected by
-the authors. This candidate is prepared for author review; it does not grant
-an open-source license by implication. Dependencies retain their own terms.
-No original dataset images or third-party detector checkpoint are included.
+OpenFaith — code for the paper accepted at AAAI 2027 (paper 12363).
+Copyright (c) 2026 OpenFaith contributors.
+
+The MIT License in LICENSE applies to the original source code, scripts,
+tests, configuration files, and accompanying documentation in this repository.
+The licensing status of the model/state and detector-response artifacts in
+models/, examples/, and provenance/ is unchanged by this source-code license;
+those artifacts are not covered by LICENSE. Dependencies retain their own terms.
+
+No original dataset images or third-party detector checkpoints are included.
+The current public candidate covers the K2 detector-response implementation
+and replay scope described in README.md and docs/PAPER_MAP.md.

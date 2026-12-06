@@ -1,15 +1,22 @@
-# OpenFaith — portable K2 release candidate
+# OpenFaith
 
-## Public release candidate
+**Why Johnny Can't Trust the Detector: Closing the Loop in Open-World Image Forensics**
+
+Ze Yu, Haiwei Wu, Xiong Li, and Jiantao Zhou
+
+**Accepted at AAAI 2027** · Paper 12363
+
+OpenFaith tests whether a frozen forensic detector's current claim remains
+supported when observation conditions change.
+
+## Current release
 
 `v0.1.0-rc1` publishes the tested core code and companion model/state assets.
 The locally executed checks and coverage limits are recorded in `VERIFY.json`
 and below; complete raw-data-to-paper-table reproduction is not claimed.
-License status is recorded in `NOTICE`.
-
-
-**Why Johnny Can't Trust the Detector: Closing the Loop in Open-World Image
-Forensics**, AAAI 2027 submission 12363.
+Original source code is licensed under MIT; see `LICENSE` and `NOTICE` for scope.
+`VERIFY.json` preserves the original October 2026 validation record;
+the current publication and licensing metadata are in `PUBLICATION.json`.
 
 This candidate contains the current directional risk features, five frozen
 K2 risk heads and calibrators, strict-source-panel heads, a portable tree
@@ -111,5 +118,24 @@ It does not regenerate images, detector features or T/C registrations, and
 it does not reproduce the complete 1F/K=5 Full tables. `docs/PAPER_MAP.md`
 records this boundary and the missing external detector/data interfaces.
 Original numerical bodies and model/source hashes are in `provenance/`.
-The original-code license has not yet been selected; see `NOTICE` for the
-current license status.
+
+## Citation
+
+If you use OpenFaith in your research, please cite the accepted paper.
+Machine-readable citation metadata are available in `CITATION.cff`.
+
+```bibtex
+@inproceedings{yu2027openfaith,
+  author = {Yu, Ze and Wu, Haiwei and Li, Xiong and Zhou, Jiantao},
+  title = {Why Johnny Can't Trust the Detector: Closing the Loop in Open-World Image Forensics},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year = {2027},
+  note = {Accepted for publication}
+}
+```
+
+## License
+
+The original source code and accompanying documentation are available under
+the MIT License. Model and response artifacts retain their existing licensing
+status, as explained in `NOTICE`; third-party dependencies retain their own terms.

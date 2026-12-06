@@ -7,6 +7,7 @@ name = "openfaith-release"
 version = "0.1.0rc1"
 description = "Portable OpenFaith K2 risk auditing and frozen-response replay"
 readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2"]
 

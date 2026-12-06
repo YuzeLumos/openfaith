@@ -19,6 +19,41 @@
       "sha256": "363854fbb6393c21f7872e0173fd23469a88ad4c08254f872c5cf2d828aa19f5"
     },
     {
+      "path": "CITATION.cff",
+      "bytes": 850,
+      "sha256": "1edf572cba2c98da84a0342b92630099ec50133483e4c9d7751d74d404e7a47e"
+    },
+    {
+      "path": "GIT_STORAGE.md",
+      "bytes": 910,
+      "sha256": "b595e256ed631462b87dac76df7f37d3a2a3475587337ccf75c3f8438e8e6907"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1079,
+      "sha256": "dd659c4fbbbabdb1bbbaa78387cf22a75c4592aa81449e05e6b5ff52eb7ba36d"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 717,
+      "sha256": "d3573aaf565d349f57fbdb7d42b95f05f5c7be8efb39f2bffd693a9ff9e2c8aa"
+    },
+    {
+      "path": "PUBLICATION.json",
+      "bytes": 1005,
+      "sha256": "0a91136d36066bebf3c385ddd814f3fbedb3ab9d5b2c1da981f9e25c29bea0ec"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6249,
+      "sha256": "e4e26ed70f9e530842481a3027154ff016aadf0ffeee4c66ba7a62302cc3378c"
+    },
+    {
+      "path": "VERIFY.json",
+      "bytes": 3868,
+      "sha256": "7238e878fa02231a70be9600026e18cf13fe2f41cfeb46536300249f86ce60a2"
+    },
+    {
       "path": "docs/PAPER_MAP.md",
       "bytes": 1527,
       "sha256": "65c4a1e47549b655d5007387303d786b0c309253ab7c4130b9f66858e376dbd9"
@@ -32,11 +67,6 @@
       "path": "examples/small_responses.npz",
       "bytes": 8392,
       "sha256": "a3555cb919913f3eaf39a11d0688bff8cf292071f260b7e7b8388a1f0d815b65"
-    },
-    {
-      "path": "GIT_STORAGE.md",
-      "bytes": 910,
-      "sha256": "b595e256ed631462b87dac76df7f37d3a2a3475587337ccf75c3f8438e8e6907"
     },
     {
       "path": "models/original/strict_k2.joblib",
@@ -69,11 +99,6 @@
       "sha256": "169b387631bdd4db0ae7dc60f51b1e3d17a4356affaee7ba99bf3d3ce49c2d8e"
     },
     {
-      "path": "NOTICE",
-      "bytes": 382,
-      "sha256": "797aad168468138a92cd3cf189fa0626a559e34b7a241423d7f657f27ed0e32b"
-    },
-    {
       "path": "provenance/MODEL_CONVERSION.json",
       "bytes": 1288,
       "sha256": "1dfd63e61604281d2aa2624e7228385baa969d449c8e726f7401ded639066b23"
@@ -84,19 +109,9 @@
       "sha256": "1949fc35ac5588cadf5c84ce24a3334bd47150846e0075c7a47baea196033fca"
     },
     {
-      "path": "PUBLICATION.json",
-      "bytes": 338,
-      "sha256": "562e31644374f87f65e28a98fc825f4725b841dc53bb1ee067cf83547fbe2d3b"
-    },
-    {
       "path": "pyproject.toml",
-      "bytes": 596,
-      "sha256": "45a1cd5aae2fedb862735f18ea0d29f86da1e1f041c092276e2fbfcad597f454"
-    },
-    {
-      "path": "README.md",
-      "bytes": 5276,
-      "sha256": "20d3085c7309a6a36761471dee596e739fec2f26faa6ff3808778523c04c2b61"
+      "bytes": 625,
+      "sha256": "389c49a9dc9f7b54347040106e7e518de0e308cd03a047eed4ad8c699c99ef42"
     },
     {
       "path": "requirements-inference.lock.txt",
@@ -177,11 +192,8 @@
       "path": "tests/test_release.py",
       "bytes": 8594,
       "sha256": "7ee2788e8053bd09255106db652db35d698239b81137712f1ebb37842a1068bb"
-    },
-    {
-      "path": "VERIFY.json",
-      "bytes": 3868,
-      "sha256": "7238e878fa02231a70be9600026e18cf13fe2f41cfeb46536300249f86ce60a2"
     }
-  ]
+  ],
+  "metadata_updated": "2026-12-06",
+  "update_scope": "Accepted-paper metadata, MIT source-code license, and citation; original code, model and response assets unchanged"
 }

@@ -7,5 +7,23 @@
   "repository_url": "https://github.com/YuzeLumos/openfaith",
   "visibility": "public",
   "scope_and_validation": "VERIFY.json",
-  "license_status": "NOTICE"
+  "license_status": "NOTICE",
+  "metadata_updated": "2026-12-06",
+  "paper": {
+    "title": "Why Johnny Can't Trust the Detector: Closing the Loop in Open-World Image Forensics",
+    "authors": [
+      "Ze Yu",
+      "Haiwei Wu",
+      "Xiong Li",
+      "Jiantao Zhou"
+    ],
+    "venue": "AAAI 2027",
+    "number": 12363,
+    "status": "accepted"
+  },
+  "code_license": "MIT",
+  "code_license_file": "LICENSE",
+  "license_scope": "Original source code and accompanying documentation; see NOTICE for artifact scope",
+  "validation_record": "VERIFY.json",
+  "validation_record_status": "Historical October 2026 checks, preserved unchanged; no new model validation claimed by this metadata update"
 }
